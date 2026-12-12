@@ -1,0 +1,7 @@
+# OpenMMLab packages.  pip install --no-deps -r environment/requirements-openmmlab.txt
+# Installed without dependencies so that opencv-python-headless stays the only OpenCV build.
+mmengine==0.10.7
+mmcv-lite==2.1.0
+mmpretrain==1.2.0
+mmaction2==1.2.0
+decord==0.6.0

@@ -1,0 +1,14 @@
+# Downloaded or generated locally.
+/data/
+/checkpoints/
+/downloads/
+/outputs/
+/upload/
+/vendor/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+*.log

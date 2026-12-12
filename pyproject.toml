@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vcebench"
+version = "0.1.0"
+description = "VCEBench: a video-centric benchmark for video capsule endoscopy analysis"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "pandas",
+  "torch",
+  "torchvision",
+  "scikit-learn",
+  "tqdm",
+  "opencv-python-headless",
+  "pyarrow",
+  "pyyaml",
+  "pillow",
+]
+
+[tool.setuptools.packages.find]
+include = ["vcebench*"]

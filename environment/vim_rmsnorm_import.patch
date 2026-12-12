@@ -1,0 +1,18 @@
+diff --git a/vim/models_mamba.py b/vim/models_mamba.py
+index 3be8bb1..4d9b3fd 100644
+--- a/vim/models_mamba.py
++++ b/vim/models_mamba.py
+@@ -27,7 +27,12 @@ import random
+ try:
+     from mamba_ssm.ops.triton.layer_norm import RMSNorm, layer_norm_fn, rms_norm_fn
+ except ImportError:
+-    RMSNorm, layer_norm_fn, rms_norm_fn = None, None, None
++    # mamba-ssm <1.2 ships this module as `layernorm`; Vim was written against the >=1.2 name.
++    # Without this fallback RMSNorm stays None and create_block() dies inside partial(None, ...).
++    try:
++        from mamba_ssm.ops.triton.layernorm import RMSNorm, layer_norm_fn, rms_norm_fn
++    except ImportError:
++        RMSNorm, layer_norm_fn, rms_norm_fn = None, None, None
+ 
+ 
+ __all__ = [
