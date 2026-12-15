@@ -29,14 +29,16 @@ pip install causal-conv1d==1.4.0
 
 ## Data and checkpoints
 
-- `VCEBench-Data`: **link to be added**. Training and validation frames from
+- [`VCEBench-Data`](https://drive.google.com/drive/folders/1yqYXF6i-nmdf0Bt0PF7wKWiWB2vkP31A?usp=sharing):
+  training and validation frames from
   [Galar](https://doi.org/10.1038/s41597-025-05112-7) and the densely annotated
   [Kvasir-Capsule](https://doi.org/10.1038/s41597-021-00920-z) test set.
-- `VCEBench-Checkpoints`: **link to be added**.
+- [`VCEBench-Checkpoints`](https://drive.google.com/file/d/1EUSoXisUZL9T40n2IEjP2DUAC4u6HcVI/view?usp=sharing):
+  trained weights of all models.
 
 ```bash
-bash scripts/download.sh data        <VCEBench-Data link>          # requires: pip install gdown
-bash scripts/download.sh checkpoints <VCEBench-Checkpoints link>
+bash scripts/download.sh data                 # requires: pip install gdown
+bash scripts/download.sh checkpoints
 bash scripts/unpack.sh data        downloads/VCEBench-Data
 bash scripts/unpack.sh checkpoints downloads/VCEBench-Checkpoints.tar
 ```
