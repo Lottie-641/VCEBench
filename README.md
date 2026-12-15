@@ -3,7 +3,9 @@
 Code for **VCEBench: A Large-Scale Video-Centric Benchmark for Video Capsule Endoscopy Analysis**
 (AAAI 2027).
 
-Paper: **to be added**
+Paper: [arXiv:2612.21658](https://arxiv.org/abs/2612.21658)
+
+![VCEBench framework](assets/framework.png)
 
 ## Environment
 
